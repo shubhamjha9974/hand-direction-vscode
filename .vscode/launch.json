@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Run ALL checks (tests + demo)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_tests.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "2. Offline demo (no webcam)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/demo_offline.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "3. Live webcam app",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/hand_direction.py",
+      "args": ["--camera", "0"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run all checks",
+      "type": "shell",
+      "command": "python run_tests.py",
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run unit tests only",
+      "type": "shell",
+      "command": "python -m pytest -v tests",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Offline demo",
+      "type": "shell",
+      "command": "python demo_offline.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Live webcam app",
+      "type": "shell",
+      "command": "python hand_direction.py",
+      "problemMatcher": []
+    }
+  ]
+}

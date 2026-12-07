@@ -1,0 +1,4 @@
+opencv-python>=4.8
+# MediaPipe's legacy `solutions` API (used by hand_direction.py) exists in 0.10.21
+# but was removed in 0.10.30. Verified working with 0.10.21.
+mediapipe==0.10.21
